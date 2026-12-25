@@ -1,30 +1,54 @@
-<h1 align="center">Hi 👋, I'm Farell Dio Revianzha</h1>
-<h3 align="center">I’m an undergraduate Informatics student who is passionate about technology, especially web development and software engineering. I enjoy learning new tools, building projects, and improving my problem-solving skills through code.</h3>
+<div align="center">
 
-👨‍💻 All of my projects are available at [https://github.com/frevszz](https://github.com/frevszz)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Farell%20Dio%20Revianzha&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Informatics%20Student%20%7C%20Web%20Developer&descAlignY=58" width="100%" alt="Farell Dio Revianzha - Informatics Student and Web Developer" />
 
-🌱 Currently Learning **Web Development and Database design**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile!;I+love+web+development;Always+learning+new+things" alt="Typing animation" />
 
-📫 How to reach me **farelldio1@gmail.com**
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://farellportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/farell-dio-revianzha/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/frevianzha_/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/743640044010733669)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farelldio1@gmail.com)
 
-### 🌐 Connect with me
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/farell-dio-revianzha/)
-[![Instagram](https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/frevianzha_/)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/743640044010733669)
-[![Website](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://farellportfolio.vercel.app/)
+## 🚀 About Me
 
-### 🛠 Tech Stack
+I’m an undergraduate Informatics student who is passionate about technology, especially **web development** and **software engineering**. I enjoy learning new tools, building projects, and improving my problem-solving skills through code.
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white)
+- 🌱 Currently learning **Web Development** and **Database Design**
+- 👨‍💻 All of my projects are on [github.com/frevszz](https://github.com/frevszz)
+- 📫 Reach me at **farelldio1@gmail.com**
 
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
+
+**Backend, Database & Programming**
+
+<img src="https://skillicons.dev/icons?i=php,mysql,cpp" alt="PHP, MySQL, C++" />
+
+**Tools & Design**
+
+<img src="https://skillicons.dev/icons?i=github,vercel,figma,pr" alt="GitHub, Vercel, Figma, Adobe Premiere Pro" />
+
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=frevszz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frevszz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=frevszz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" alt="" />
